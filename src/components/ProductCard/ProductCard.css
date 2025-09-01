@@ -1,0 +1,21 @@
+.grid {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff;
+    color: black;
+    padding: 4rem 2rem;
+    margin: 4rem 2rem;
+    border-radius: 8px;
+    width: 500px;
+    text-align: center;
+    transition: tran;
+}
+
+img {
+    width: 350px;
+    height: 200px;
+}
+
